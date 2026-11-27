@@ -3,6 +3,8 @@
 body { margin:0; }
 .top { display:flex; justify-content:space-between; align-items:center; margin:0 auto; padding:13px 16px 11px; max-width:1050px; border-bottom:1px solid var(--line); }
 .title { display:flex; align-items:center; gap:9px; color:#234c3a; }
+.actions { display:flex; gap:8px; }
+.desk-entry { background:#335c49; color:#f3f7ea; border-color:#27493a; }
 h1 { font-size:24px; margin:0; }
 main { display:grid; grid-template-columns:minmax(0,1fr) minmax(245px,296px); align-items:start; gap:19px; max-width:1050px; margin:0 auto; padding:15px 16px 30px; }
 aside { display:grid; gap:12px; }
